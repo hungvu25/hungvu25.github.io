@@ -1,18 +1,20 @@
-# Portfolio Site
+# hungvu25.github.io
 
-This repository contains the source for a small personal portfolio. The main page is [`portfolio.html`](portfolio.html).
+Personal portfolio site for **Vũ Trường Hùng** — Unity & C# Gameplay / Simulation Programmer.
 
-## Running the site
+## Structure
 
-1. Clone or download this repository.
-2. Open `portfolio.html` directly in your browser or serve the directory with any static web server.
+- [`index.html`](index.html) — Main GitHub Pages entry point (editorial dark/light theme, EN/VI support, project galleries + lightbox).
+- [`portfolio.html`](portfolio.html) — Redirects legacy links to `index.html`.
+- [`css/main.css`](css/main.css) — Custom stylesheet with CSS variables for dark obsidian and warm paper light themes.
+- [`js/i18n.js`](js/i18n.js) — English and Vietnamese copy.
+- [`js/main.js`](js/main.js) — Language switcher, theme persistence, screenshot galleries, lightbox viewer, and EmailJS v3 contact form.
+- `assets/` — Optimized WebP screenshots for *Crowns of an Unwritten World*, *Void Seeker* screenshots, and downloadable CV (`CV-Vu Truong Hung.pdf`).
 
-The site expects the folders `css`, `js` and `assets` to be present. Assets include a background video/audio, images and a downloadable CV. External libraries such as Google Fonts, Font Awesome, AOS, Typed.js and EmailJS are loaded from their CDNs.
+## Local Preview
 
-## Translation
+Open `index.html` directly in a browser or run a static server from this folder:
 
-Language data for English and Vietnamese is defined in `js/i18n.js`. Use the **EN** and **VI** buttons at the top of the page to switch languages. Your choice is saved in the browser so it persists on reload.
-
-## Contact form
-
-At the bottom of the page is a contact form powered by EmailJS. Fill in your name, email and message then press **Send**. A status message will indicate whether the request succeeded. An active internet connection is required for sending.
+```bash
+python -m http.server 8000
+```

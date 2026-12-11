@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vũ Trường Hùng — Gameplay &amp; Simulation Programmer</title>
+  <meta name="description" content="Portfolio of Vũ Trường Hùng — IT senior at UTH building 2D games and deterministic simulation systems in Unity and C#." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vũ Trường Hùng — Gameplay & Simulation Programmer" />
+  <meta property="og:description" content="Unity & C# developer behind Crowns of an Unwritten World and Void Seeker." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/crowns/living-city.webp" />
+
+  <!-- Minimal SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111214'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='32' font-weight='600' fill='%23D9A441'%3EH%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Be Vietnam Pro (UI & Vietnamese), Lora (Editorial Serif), JetBrains Mono (Specs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.classList.add('light-theme');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">HV</span>
+        <span class="brand-name">Hùng Vũ</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary navigation">
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#about" data-i18n="nav_about">Background</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">Gameplay &amp; Simulation Programmer · Ho Chi Minh City</p>
+          <h1 class="hero-title">Vũ Trường Hùng</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            IT senior at UTH building 2D games and deterministic simulation systems in Unity and C#. Recently shipped <em>Crowns of an Unwritten World</em> — a real-time civilization sandbox with a standalone pure-C# core and 401 automated tests.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary" data-i18n="hero_cta_work">View Projects</a>
+            <a href="assets/CV-Vu%20Truong%20Hung.pdf" class="btn btn-secondary" download="CV-Vu Truong Hung.pdf" data-i18n="hero_cta_cv">Download CV (PDF)</a>
+          </div>
+
+          <ul class="hero-links" aria-label="External profiles">
+            <li>
+              <a href="https://github.com/hungvu25" target="_blank" rel="noopener noreferrer">
+                GitHub <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://hungvu.itch.io" target="_blank" rel="noopener noreferrer">
+                Itch.io <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/hungvu25" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:vhung9958@gmail.com">
+                vhung9958@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick profile overview">
+          <div class="portrait-frame">
+            <img
+              src="https://avatars.githubusercontent.com/u/79560590?v=4"
+              alt="Portrait of Vũ Trường Hùng"
+              width="320"
+              height="320"
+              loading="eager"
+            />
+          </div>
+          <dl class="quick-ledger">
+            <div class="ledger-row">
+              <dt data-i18n="ledger_role_label">Focus</dt>
+              <dd data-i18n="ledger_role_val">Unity 6 · Pure C# · 2D Systems</dd>
+            </div>
+            <div class="ledger-row">
+              <dt data-i18n="ledger_edu_label">University</dt>
+              <dd data-i18n="ledger_edu_val">UTH · IT Senior (2023–2027)</dd>
+            </div>
+            <div class="ledger-row">
+              <dt data-i18n="ledger_status_label">Availability</dt>
+              <dd class="status-available">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="ledger_status_val">Open to Intern / Junior Roles</span>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01</span>
+          <div>
+            <h2 data-i18n="work_title">Selected Work</h2>
+            <p class="section-sub" data-i18n="work_sub">Playable builds, simulation architecture, and solo projects shipped in Unity.</p>
+          </div>
+        </div>
+
+        <!-- Featured Project 01: Crowns of an Unwritten World -->
+        <article class="project-featured reveal" data-project="crowns">
+          <div class="project-top">
+            <div class="project-heading">
+              <div class="project-meta">
+                <span class="tag tag-accent" data-i18n="crowns_badge">Featured · v5.0.1</span>
+                <span class="meta-text">2025 – 2026</span>
+                <span class="meta-dot" aria-hidden="true">·</span>
+                <span class="meta-text" data-i18n="crowns_genre">Civilization Simulation &amp; RTS Sandbox</span>
+              </div>
+              <h3 class="project-title">Crowns of an Unwritten World</h3>
+            </div>
+            <div class="project-top-actions">
+              <a href="https://github.com/hungvu25/LORD" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <span data-i18n="crowns_btn_repo">Source on GitHub</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Screenshot Showcase -->
+          <div class="gallery-stage">
+            <button
+              type="button"
+              class="stage-frame"
+              data-lightbox-trigger="crowns"
+              aria-label="Open full-size screenshot"
+            >
+              <img
+                id="crowns-stage-img"
+                src="assets/crowns/living-city.webp"
+                alt="Crowns of an Unwritten World — Era IV coastal city, trade, and lighting"
+                width="1440"
+                height="810"
+                loading="eager"
+              />
+              <span class="stage-zoom-hint" data-i18n="gallery_zoom">Click to expand</span>
+            </button>
+            <div class="stage-bar">
+              <p class="stage-caption" id="crowns-stage-caption" data-i18n="crowns_cap_0">
+                Era IV coastal settlement with night lighting, naval trade routes, and live world chronicle.
+              </p>
+              <span class="stage-counter" id="crowns-stage-counter">01 / 04</span>
+            </div>
+
+            <div class="thumb-strip" role="tablist" aria-label="Crowns screenshots">
+              <button type="button" class="thumb-btn is-active" data-gallery="crowns" data-index="0" role="tab" aria-selected="true">
+                <img src="assets/crowns/living-city.webp" alt="" width="240" height="135" loading="lazy" />
+                <span data-i18n="crowns_tab_0">Era IV City</span>
+              </button>
+              <button type="button" class="thumb-btn" data-gallery="crowns" data-index="1" role="tab" aria-selected="false">
+                <img src="assets/crowns/city-builder.webp" alt="" width="240" height="135" loading="lazy" />
+                <span data-i18n="crowns_tab_1">City Builder</span>
+              </button>
+              <button type="button" class="thumb-btn" data-gallery="crowns" data-index="2" role="tab" aria-selected="false">
+                <img src="assets/crowns/siege-diplomacy.webp" alt="" width="240" height="135" loading="lazy" />
+                <span data-i18n="crowns_tab_2">Siege &amp; Diplomacy</span>
+              </button>
+              <button type="button" class="thumb-btn" data-gallery="crowns" data-index="3" role="tab" aria-selected="false">
+                <img src="assets/crowns/main-menu.webp" alt="" width="240" height="135" loading="lazy" />
+                <span data-i18n="crowns_tab_3">Main Menu &amp; 9 Modes</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Details + Engineering Specs -->
+          <div class="project-body-grid">
+            <div class="project-narrative">
+              <p data-i18n="crowns_summary">
+                An autonomous medieval-fantasy civilization simulation and real-time grand strategy sandbox built in Unity 6 (2D URP). Kingdoms evolve organically from early settlers across five eras—planning walled districts, researching technologies, negotiating treaties, and waging wars without scripted outcomes.
+              </p>
+              <ul class="detail-list">
+                <li data-i18n="crowns_hl_1">
+                  <strong>Decoupled Pure-C# Simulation Core:</strong> 137 standalone C# files targeting <code>netstandard 2.1</code> with zero <code>UnityEngine</code> dependencies, strict zero-warning Roslyn compilation, and versioned JSON save serialization.
+                </li>
+                <li data-i18n="crowns_hl_2">
+                  <strong>Autonomous World Systems:</strong> 83-node tech tree across 11 domains, A* road network and crowd avoidance, 8-district city planning, synchronized war/trade treaty validation, and physical monarch survival &amp; dynasty succession.
+                </li>
+                <li data-i18n="crowns_hl_3">
+                  <strong>Verified Quality &amp; Performance:</strong> 401 automated NUnit tests (278 EditMode + 123 PlayMode) passing with zero errors; multi-seed 100-year benchmarks run at 5.07 ms/tick with 1,000 active soldiers.
+                </li>
+              </ul>
+            </div>
+
+            <aside class="spec-sheet" aria-label="Technical specifications">
+              <h4 class="spec-heading" data-i18n="spec_heading">Engineering Snapshot</h4>
+              <dl class="spec-list">
+                <div class="spec-item">
+                  <dt data-i18n="spec_engine">Engine</dt>
+                  <dd>Unity 6 (2D URP)</dd>
+                </div>
+                <div class="spec-item">
+                  <dt data-i18n="spec_core">Sim Core</dt>
+                  <dd data-i18n="spec_core_val">137 Pure C# Files (0 Unity refs)</dd>
+                </div>
+                <div class="spec-item">
+                  <dt data-i18n="spec_tests">Tests</dt>
+                  <dd>401 Pass (278 Edit + 123 Play)</dd>
+                </div>
+                <div class="spec-item">
+                  <dt data-i18n="spec_perf">Benchmark</dt>
+                  <dd>5.07 ms/tick @ 1,000 units</dd>
+                </div>
+                <div class="spec-item">
+                  <dt data-i18n="spec_art">Art Pipeline</dt>
+                  <dd>Blender 3D-to-Pixel · 721 strips</dd>
+                </div>
+              </dl>
+              <div class="tech-tags">
+                <span>C#</span>
+                <span>Unity 6</span>
+                <span>2D URP</span>
+                <span>NUnit</span>
+                <span>A* Pathfinding</span>
+                <span>Blender</span>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <!-- Project 02: Void Seeker -->
+        <article class="project-secondary reveal" data-project="voidseeker">
+          <div class="secondary-media">
+            <button
+              type="button"
+              class="stage-frame stage-frame-sm"
+              data-lightbox-trigger="voidseeker"
+              aria-label="Inspect Void Seeker screenshots"
+            >
+              <img
+                id="voidseeker-stage-img"
+                src="assets/ui_login.png"
+                alt="Void Seeker title screen"
+                width="800"
+                height="480"
+                loading="lazy"
+              />
+              <span class="stage-zoom-hint" data-i18n="gallery_zoom">Click to expand</span>
+            </button>
+            <div class="mini-thumbs" role="tablist" aria-label="Void Seeker screenshots">
+              <button type="button" class="mini-thumb is-active" data-gallery="voidseeker" data-index="0" role="tab" aria-selected="true" data-i18n="void_tab_0">Title Screen</button>
+              <button type="button" class="mini-thumb" data-gallery="voidseeker" data-index="1" role="tab" aria-selected="false" data-i18n="void_tab_1">Gameplay</button>
+            </div>
+          </div>
+
+          <div class="secondary-content">
+            <div class="project-meta">
+              <span class="meta-text">2024</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span class="meta-text" data-i18n="void_genre">2D Top-Down Roguelike Shooter</span>
+            </div>
+            <h3 class="project-title">Void Seeker</h3>
+            <p data-i18n="void_desc">
+              My first complete solo Unity project—a retro pixel-art survival shooter built to practice core gameplay loops from scratch. Players manage scarce ammo while surviving escalating waves of enemies with distinct chase and spawn behaviors.
+            </p>
+            <ul class="detail-list detail-list-compact">
+              <li data-i18n="void_hl_1">Implemented player movement, aiming, projectile pooling, and enemy wave spawning in C#.</li>
+              <li data-i18n="void_hl_2">Designed real-time HUD feedback for health, ammo pickups, and kill counter, then shipped as a playable WebGL build on Itch.io.</li>
+            </ul>
+
+            <div class="secondary-footer">
+              <div class="tech-tags">
+                <span>Unity</span>
+                <span>C#</span>
+                <span>2D Pixel Art</span>
+                <span>WebGL</span>
+              </div>
+              <a href="https://hungvu.itch.io/void-seaker" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <span data-i18n="void_btn">Play on Itch.io</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Background: Experience & Education -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02</span>
+          <div>
+            <h2 data-i18n="about_title">Background</h2>
+            <p class="section-sub" data-i18n="about_sub">Hands-on game engineering experience alongside university coursework.</p>
+          </div>
+        </div>
+
+        <div class="two-col-ledger reveal">
+          <div class="ledger-column">
+            <h3 class="col-label" data-i18n="exp_heading">Experience</h3>
+            <div class="entry">
+              <div class="entry-head">
+                <h4 data-i18n="exp_role">Independent Game Developer</h4>
+                <span class="entry-date" data-i18n="exp_date">2024 – Present</span>
+              </div>
+              <p class="entry-org" data-i18n="exp_org">Personal Projects &amp; Freelance · Remote</p>
+              <ul class="entry-points">
+                <li data-i18n="exp_1">Built and shipped 2D games in Unity and C#, progressing from small WebGL prototypes (<em>Void Seeker</em>) to a multi-system civilization simulation (<em>Crowns of an Unwritten World</em>).</li>
+                <li data-i18n="exp_2">Architected decoupled pure-C# game logic, A* pathfinding, diplomacy state machines, and backward-compatible JSON save systems.</li>
+                <li data-i18n="exp_3">Established automated EditMode/PlayMode test suites (NUnit), strict Roslyn build checks, and standalone Windows 64-bit release pipelines.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ledger-column">
+            <h3 class="col-label" data-i18n="edu_heading">Education</h3>
+            <div class="entry">
+              <div class="entry-head">
+                <h4 data-i18n="edu_school">Ho Chi Minh City University of Transport (UTH)</h4>
+                <span class="entry-date">2023 – 2027</span>
+              </div>
+              <p class="entry-org" data-i18n="edu_program">B.Sc. in Information Technology — High-Quality Program</p>
+              <dl class="edu-facts">
+                <div>
+                  <dt data-i18n="edu_status_label">Standing</dt>
+                  <dd data-i18n="edu_status_val">Year 4 Student (High-Quality Training Institute)</dd>
+                </div>
+                <div>
+                  <dt>GPA</dt>
+                  <dd>3.17 / 4.0</dd>
+                </div>
+                <div>
+                  <dt data-i18n="edu_focus_label">Core Areas</dt>
+                  <dd data-i18n="edu_focus_val">Object-Oriented Programming, Data Structures &amp; Algorithms, Software Engineering</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Toolchain -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03</span>
+          <div>
+            <h2 data-i18n="skills_title">Skills &amp; Toolchain</h2>
+            <p class="section-sub" data-i18n="skills_sub">Tools and fundamentals I actually use in shipped projects.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3 data-i18n="skill_cat_lang">Languages</h3>
+            <ul>
+              <li>C# <span class="skill-note" data-i18n="skill_note_primary">Primary</span></li>
+              <li>C++</li>
+              <li>Python <span class="skill-note" data-i18n="skill_note_basic">Scripting / Tools</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skill_cat_engine">Engine &amp; Systems</h3>
+            <ul>
+              <li>Unity 6 (2D URP)</li>
+              <li data-i18n="skill_sim">Pure C# Simulation Isolation</li>
+              <li data-i18n="skill_oop">OOP &amp; State Machines</li>
+              <li data-i18n="skill_nav">A* Pathfinding &amp; Steering</li>
+              <li>Unity Input System &amp; UI</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skill_cat_tools">Testing &amp; Tooling</h3>
+            <ul>
+              <li>NUnit (EditMode / PlayMode)</li>
+              <li>Git &amp; GitHub</li>
+              <li>Visual Studio Code</li>
+              <li>Roslyn Strict Builds</li>
+              <li data-i18n="skill_blender">Blender (3D-to-Pixel Sprites)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skill_cat_work">Working Style</h3>
+            <ul>
+              <li data-i18n="skill_w1">Independent Problem Solving</li>
+              <li data-i18n="skill_w2">Technical Documentation (EN)</li>
+              <li data-i18n="skill_w3">Self-directed R&amp;D &amp; Playtesting</li>
+              <li data-i18n="skill_w4">Team Collaboration &amp; Time Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-last" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04</span>
+          <div>
+            <h2 data-i18n="contact_title">Contact</h2>
+            <p class="section-sub" data-i18n="contact_sub">Open to Unity / C# game developer internships, junior positions, and indie collaborations.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <div class="contact-block">
+              <span class="contact-label">Email</span>
+              <div class="email-row">
+                <a href="mailto:vhung9958@gmail.com" class="email-link">vhung9958@gmail.com</a>
+                <button type="button" class="copy-btn" id="copy-email" data-email="vhung9958@gmail.com" data-i18n="contact_copy">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label" data-i18n="contact_location_label">Location</span>
+              <p class="contact-value" data-i18n="contact_location_val">Binh Thanh District, Ho Chi Minh City (GMT+7)</p>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label" data-i18n="contact_links_label">Profiles</span>
+              <ul class="profile-links">
+                <li><a href="https://github.com/hungvu25" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                <li><a href="https://hungvu.itch.io" target="_blank" rel="noopener noreferrer">Itch.io ↗</a></li>
+                <li><a href="https://www.linkedin.com/in/hungvu25" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                <li><a href="https://www.facebook.com/hungvu25" target="_blank" rel="noopener noreferrer">Facebook ↗</a></li>
+                <li><a href="https://www.tiktok.com/@voidseekersvn" target="_blank" rel="noopener noreferrer">TikTok ↗</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="field">
+              <label for="contact-name" data-i18n="contact_name_label">Name</label>
+              <input type="text" id="contact-name" name="name" required autocomplete="name" data-i18n-placeholder="contact_name_placeholder" placeholder="Your name" />
+            </div>
+
+            <div class="field">
+              <label for="contact-email" data-i18n="contact_email_label">Email</label>
+              <input type="email" id="contact-email" name="email" required autocomplete="email" data-i18n-placeholder="contact_email_placeholder" placeholder="you@example.com" />
+            </div>
+
+            <div class="field">
+              <label for="contact-message" data-i18n="contact_message_label">Message</label>
+              <textarea id="contact-message" name="message" rows="4" required data-i18n-placeholder="contact_message_placeholder" placeholder="Tell me about the role, project, or question..."></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="contact-submit" data-i18n="contact_send_btn">Send Message</button>
+              <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer_copy">© 2026 Vũ Trường Hùng. Handcrafted with plain HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-top" data-i18n="footer_top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span class="lightbox-counter" id="lightbox-counter">01 / 04</span>
+        <button type="button" class="icon-btn lightbox-close" data-lightbox-close aria-label="Close viewer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-media">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous screenshot">‹</button>
+        <img id="lightbox-img" src="" alt="" />
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next screenshot">›</button>
+      </div>
+
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- EmailJS v3 -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

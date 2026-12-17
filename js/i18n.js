@@ -10,14 +10,14 @@ window.PORTFOLIO_I18N = {
 
     hero_eyebrow: "Gameplay & Simulation Programmer · Ho Chi Minh City",
     hero_lead:
-      "IT senior at UTH building 2D games and deterministic simulation systems in Unity and C#. Recently shipped <em>Crowns of an Unwritten World</em> — a real-time civilization sandbox with a standalone pure-C# core and 401 automated tests.",
+      "Final-year IT student at UTH building 2D games and deterministic simulation systems in Unity and C#. Recently shipped <em>Crowns of an Unwritten World</em> — a real-time civilization sandbox with a standalone pure-C# core and 401 automated tests.",
     hero_cta_work: "View Projects",
     hero_cta_cv: "Download CV (PDF)",
 
     ledger_role_label: "Focus",
     ledger_role_val: "Unity 6 · Pure C# · 2D Systems",
     ledger_edu_label: "University",
-    ledger_edu_val: "UTH · IT Senior (2023–2027)",
+    ledger_edu_val: "UTH · Year 4 IT (2023–2027)",
     ledger_status_label: "Availability",
     ledger_status_val: "Open to Intern / Junior Roles",
 

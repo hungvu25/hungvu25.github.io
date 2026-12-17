@@ -1,16 +1,16 @@
 // Bilingual copy (English / Vietnamese) — direct, grounded developer tone
 window.PORTFOLIO_I18N = {
   en: {
-    page_title: "Vũ Trường Hùng — Gameplay & Simulation Programmer",
+    page_title: "Vũ Trường Hùng — Unity Game Developer",
 
     nav_work: "Work",
     nav_about: "Background",
     nav_skills: "Skills",
     nav_contact: "Contact",
 
-    hero_eyebrow: "Gameplay & Simulation Programmer · Ho Chi Minh City",
+    hero_eyebrow: "Unity Game Developer · Ho Chi Minh City",
     hero_lead:
-      "Final-year IT student at UTH building 2D games and deterministic simulation systems in Unity and C#. Recently shipped <em>Crowns of an Unwritten World</em> — a real-time civilization sandbox with a standalone pure-C# core and 401 automated tests.",
+      "Final-year Information Technology student at UTH pursuing game development with Unity and C#. Recently built <em>Crowns of an Unwritten World</em> — a 2D civilization sandbox with a standalone pure-C# core and 401 automated tests.",
     hero_cta_work: "View Projects",
     hero_cta_cv: "Download CV (PDF)",
 
@@ -135,16 +135,16 @@ window.PORTFOLIO_I18N = {
   },
 
   vi: {
-    page_title: "Vũ Trường Hùng — Lập trình viên Gameplay & Mô phỏng",
+    page_title: "Vũ Trường Hùng — Lập trình viên Game Unity",
 
     nav_work: "Dự án",
     nav_about: "Hồ sơ",
     nav_skills: "Kỹ năng",
     nav_contact: "Liên hệ",
 
-    hero_eyebrow: "Lập trình Gameplay & Hệ thống Mô phỏng · TP.HCM",
+    hero_eyebrow: "Lập trình viên Game Unity · TP.HCM",
     hero_lead:
-      "Sinh viên năm 4 CNTT tại ĐH Giao thông Vận tải TP.HCM (UTH), tập trung xây dựng game 2D và hệ thống mô phỏng bằng Unity &amp; C#. Dự án gần nhất là <em>Crowns of an Unwritten World</em> — game mô phỏng văn minh thời gian thực với lõi pure C# độc lập và 401 bài test tự động.",
+      "Sinh viên năm 4 chuyên ngành Công nghệ Thông tin tại ĐH Giao thông Vận tải TP.HCM (UTH), theo đuổi lập trình game với Unity &amp; C#. Dự án gần nhất của mình là <em>Crowns of an Unwritten World</em> — game mô phỏng văn minh 2D với lõi pure C# độc lập và 401 bài test tự động.",
     hero_cta_work: "Xem dự án",
     hero_cta_cv: "Tải CV (PDF)",
 
